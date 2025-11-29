@@ -1,0 +1,6 @@
+company/Marketing/Archives/produk.pdf
+company/Marketing/Archives/proposal.pdf
+company/Marketing/Archives/cv.pdf
+company/Marketing/Documents/produk.pdf
+company/Marketing/Documents/proposal.pdf
+company/Marketing/Documents/cv.pdf
